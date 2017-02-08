@@ -6,3 +6,7 @@ With JQuery it took me 58 lines of code plus extra code per line to achieve the 
 
 ### JQuery 
 
+![](https://github.com/Krishneil1/JQuery-VS-AngularJS/blob/master/JQuery.PNG)
+
+### AngularJS
+![](https://github.com/Krishneil1/JQuery-VS-AngularJS/blob/master/Angular.PNG)
